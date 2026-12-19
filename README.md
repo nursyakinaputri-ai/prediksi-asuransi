@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Prediksi Biaya Asuransi Medis
 
 Aplikasi web interaktif berbasis **Streamlit** untuk memprediksi biaya asuransi medis tahunan (`charges`) menggunakan model **Multiple Linear Regression** yang telah di-deploy sebagai pipeline.
